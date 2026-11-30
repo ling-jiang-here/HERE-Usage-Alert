@@ -1,0 +1,2 @@
+usage_date_utc,metric,quantity,unit,feature_id,app_id,project_id,billing_tag,category,dimension_key,source_retrieved_at_utc,usage_hour_utc
+2026-11-29,Geocode & Reverse Geocode,1.0,Transactions,hrn:here:service::olp-here:geocode-7,So9MjdlTqdm9g3PM9xfO,hrn:here:authorization::org572296711:project/ua-03e1b55d6906a,N/A,LocationServices,"{""app_id"":""So9MjdlTqdm9g3PM9xfO"",""billing_tag"":""N/A"",""feature_id"":""hrn:here:service::olp-here:geocode-7"",""project_id"":""hrn:here:authorization::org572296711:project/ua-03e1b55d6906a""}",2026-11-30T21:28:49.990511+00:00,
